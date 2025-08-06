@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Art Linails - Portafolio</title>
+<style>
+body {
+margin: 0;
+font-family: 'Arial', sans-serif;
+background: #fff0f5;
+color: #333;
+}
+
+header {
+background: linear-gradient(to right, #ff69b4, #ffc0cb);
+color: white;
+text-align: center;
+padding: 2rem;
+}
+
+header h1 {
+margin: 0;
+font-size: 3em;
+}
+
+nav {
+display: flex;
+justify-content: center;
+background-color: #ffe4e1;
+padding: 1rem;
+gap: 2rem;
+}
+
+nav a {
+text-decoration: none;
+color: #d63384;
+font-weight: bold;
+}
+
+section {
+padding: 2rem;
+}
+
+.servicios ul {
+list-style: none;
+padding-left: 0;
+columns: 2;
+}
+
+.servicios li {
+margin: 0.5rem 0;
+}
+
+.galeria {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+gap: 1rem;
+}
+
+.galeria img {
+width: 100%;
+border-radius: 8px;
+}
+
+footer {
+text-align: center;
+background-color: #ffb6c1;
+color: #fff;
+padding: 1rem;
+}
+
+.contacto a {
+color: #d63384;
+font-weight: bold;
+}
+
+@media (max-width: 600px) {
+.servicios ul {
+columns: 1;
+}
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Art Linails</h1>
+<p>¡Donde la creatividad se encuentra con tus uñas!</p>
+</header>
+
+<nav>
+<a href="#sobre-mi">Sobre mí</a>
+<a href="#servicios">Servicios</a>
+<a href="#galeria">Galería</a>
+<a href="#contacto">Contacto</a>
+</nav>
+
+<section id="sobre-mi">
+<h2>Sobre mí</h2>
+<p>Mi nombre es <strong>Heylin Lugo</strong>, manicurista y fundadora de <em>Art Linails</em>. Soy una persona creativa y apasionada por el arte en uñas. Mi enfoque es personalizar cada diseño según los gustos y estilo de cada clienta.</p>
+</section>
+
+<section id="servicios" class="servicios">
+<h2>Servicios</h2>
+<ul>
+<li>Acrílico</li>
+<li>Kapping</li>
+<li>Jelly Tips</li>
+<li>Dipping</li>
+<li>Mantenimiento</li>
+<li>Retiro</li>
+<li>Semipermanente</li>
+<li>¡Y mucho más!</li>
+</ul>
+</section>
+
+<section id="galeria" class="galeria">
+<h2>Galería</h2>
+<!-- Puedes reemplazar estas imágenes por las tuyas -->
+<img src="https://via.placeholder.com/200x200?text=Diseño+1" alt="Diseño 1" />
+<img src="https://via.placeholder.com/200x200?text=Diseño+2" alt="Diseño 2" />
+<img src="https://via.placeholder.com/200x200?text=Diseño+3" alt="Diseño 3" />
+<img src="https://via.placeholder.com/200x200?text=Diseño+4" alt="Diseño 4" />
+</section>
+
+<section id="contacto" class="contacto">
+<h2>Contacto</h2>
+<p>¿Quieres agendar tu cita o ver más diseños? ¡Sígueme en Instagram!</p>
+<p><a href="https://instagram.com/art.linails" target="_blank">@art.linails</a></p>
+</section>
+
+<footer>
+<p>© 2025 Art Linails · Diseñado por Heylin Lugo</p>
+</footer>
+
+</body>
+</html>
